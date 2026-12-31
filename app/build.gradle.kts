@@ -2,16 +2,17 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
+    id("com.google.devtools.ksp")
 }
 
 android {
-        namespace = "com.example.pontoleve"
+        namespace = "com.example.prontoleve"
         compileSdk = 37
 
 
 
     defaultConfig {
-        applicationId = "com.example.receitas"
+        applicationId = "com.example.prontoleve"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -42,6 +43,7 @@ dependencies {
     val versaoRoom = "2.6.1"
     implementation("androidx.room:room-runtime:$versaoRoom")
     implementation("androidx.room:room-ktx:$versaoRoom")
+    ksp("androidx.room:room-compiler:2.7.1")
 
 
     // Reprodução de vídeo (ExoPlayer / Media3)

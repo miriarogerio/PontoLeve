@@ -28,8 +28,9 @@ import com.example.prontoleve.ui.theme.VermelhoPrincipal
 
 
 @Composable
-fun CabecalhoApp(aoClicarMenu: () -> Unit,
-                 align: Modifier.Companion.(Alignment) -> Modifier = { this }) {
+fun CabecalhoApp(
+    aoClicarMenu: () -> Unit
+) {
     Box(
         modifier = Modifier
             .fillMaxWidth()
