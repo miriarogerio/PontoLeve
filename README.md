@@ -165,7 +165,7 @@ Antes de executar o projeto, é necessário ter instalado:
 Abra o terminal e execute:
 
 ```bash
-https://github.com/miriarogerio/PontoLeve.git
+gh repo clone miriarogerio/PontoLeve
 ```
 
 
