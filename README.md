@@ -165,7 +165,7 @@ Antes de executar o projeto, é necessário ter instalado:
 Abra o terminal e execute:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/PontoLeve.git
+https://github.com/miriarogerio/PontoLeve.git
 ```
 
 
