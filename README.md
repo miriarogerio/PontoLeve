@@ -1,12 +1,19 @@
 ## PontoLeve
-📋 ## Descrição do projeto
+
+📋  Descrição do projeto
 
 Protótipo funcional de aplicativo Android voltado à busca e organização de receitas para pessoas com restrições alimentares, elaborado no âmbito da atividade de Fundamentos do Desenvolvimento Mobile da Uninter. A solução simula o fluxo completo de navegação, filtragem, cadastro/consulta de receitas e armazenamento local de dados, estruturando a camada de apresentação com Jetpack Compose
 
-🎯 ## Objetivo
+
+
+
+🎯  Objetivo
 Demonstrar, na prática, como fazer — versionamento estruturado, conteinerização e integração contínua — reduzem gargalos comuns de desenvolvimento, como atrasos nas entregas, conflitos na integração de código e tempo gasto na configuração de ambientes.
 
-🛠️ ## Tecnologias utilizadas
+
+
+
+🛠️  Tecnologias utilizadas
 
 - Kotlin
 - Android Studio
@@ -15,15 +22,19 @@ Demonstrar, na prática, como fazer — versionamento estruturado, conteineriza�
 - Navigation Compose
 
 
-💻 ## Funcionalidades
+
+
+💻  Funcionalidades
 
  - Atribuir receita
  - Buscar por receitas
  - Adicionar vídeo
  - Filtrar por categoria 
 
+
+
  
-📁 ## Estrutura de pastas
+📁  Estrutura de pastas
 
 O projeto está organizado em pacotes:
 
@@ -33,6 +44,7 @@ O projeto está organizado em pacotes:
 - `ui/theme`: temas, componentes e telas do aplicativo.
 
 
+```text
 PontoLeve/
 │
 ├── .github/
@@ -122,9 +134,12 @@ PontoLeve/
             └── java/
                 └── com/example/prontoleve/
                     └── ExampleInstrumentedTest.kt
+```
 
 
-⚙️ ## Instruções de instalação
+
+
+⚙️ Instruções de instalação
 
 
  Requisitos para instalação
@@ -138,12 +153,14 @@ Antes de executar o projeto, é necessário ter instalado:
 - **Git:** para clonar o repositório.
 
 
+
+
 ▶️ Instruções de execução
 
 
-# Como instalar o projeto
+ Como instalar o projeto
 
-## 1. Clonar o repositório
+ 1. Clonar o repositório
 
 Abra o terminal e execute:
 
@@ -152,7 +169,7 @@ git clone https://github.com/SEU-USUARIO/PontoLeve.git
 ```
 
 
-## 2. Abrir o projeto no Android Studio
+ 2. Abrir o projeto no Android Studio
 
 1. Abra o Android Studio.
 2. Selecione **Open**.
@@ -160,7 +177,7 @@ git clone https://github.com/SEU-USUARIO/PontoLeve.git
 4. Clique em **OK**.
 5. Aguarde a sincronização do Gradle.
 
-### 3. Configurar o Android SDK
+ 3. Configurar o Android SDK
 
 1. No Android Studio, acesse **Tools > SDK Manager**.
 
@@ -170,7 +187,7 @@ git clone https://github.com/SEU-USUARIO/PontoLeve.git
 
 4. Clique em **Apply** e aguarde a instalação.
 
-### 4. Executar o aplicativo
+4. Executar o aplicativo
 
 É possível executar o PontoLeve de duas maneiras:
 
@@ -192,13 +209,20 @@ git clone https://github.com/SEU-USUARIO/PontoLeve.git
 6. Clique em **Run (▶)**.
 
 
+
+
 🧪 Rodando os testes
 
 Android Emulator (AVD)
 
 
+
+
 📄 Licença
 Este projeto está licenciado sob a licença MIT — veja o arquivo LICENSE para mais detalhes.
+
+
+
 
 👥 Equipe
 
